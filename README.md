@@ -1,4 +1,4 @@
-# Validating Moneyball: MLB Run Production Analysis
+# Validating Moneyball: MLB Run Prediction Analysis
 
 Statistical analysis of 2011 MLB data to determine which offensive statistics best predict team run production.
 
